@@ -1,3 +1,4 @@
+onboarding = false
 # herdr configuration
 # Place this file at ~/.config/herdr/config.toml
 
@@ -25,8 +26,32 @@
 # red = "#ff6188"
 # green = "#a6e3a1"
 
-name = "tokyo-night"
+name = "rose-pine-dawn"
 auto_switch = false
+
+[theme.custom]
+# Inverted purple chrome on light Dawnfox terminal:
+# - Purple tab strip & inactive tabs with light text
+# - Light active tab with purple text
+panel_bg = "#4a3b69"
+sidebar_bg = "#3e3159"
+surface_dim = "#352a4c"
+surface0 = "#5e4d82"
+surface1 = "#6b5891"
+active_row_bg = "#5b4a7e"
+selection_bg = "#6d5a94"
+accent = "#f5effa"
+text = "#faf4ed"
+subtext0 = "#f2ecf9"
+overlay0 = "#b8a8d0"
+overlay1 = "#d8cce8"
+mauve = "#cba6f7"
+green = "#a6e3a1"
+yellow = "#f9e2af"
+red = "#f38ba8"
+blue = "#89b4fa"
+teal = "#94e2d5"
+peach = "#fab387"
 [terminal]
 # Executable used for new interactive panes.
 # Empty means $SHELL, then /bin/sh.
@@ -286,4 +311,4 @@ pane_history = false
 [advanced]
 # Maximum scrollback buffer size in bytes retained per pane terminal.
 # Matches Ghostty's default scrollback-limit behavior.
-# scrollback_limit_bytes = 10000000
+scrollback_limit_bytes = 20000000

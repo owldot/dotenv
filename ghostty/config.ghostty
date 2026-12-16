@@ -1,0 +1,21 @@
+font-size = 17
+# Turn off all font ligatures.
+font-feature = -calt, -liga, -dlig
+
+theme = Dawnfox
+minimum-contrast = 3
+
+scrollback-limit-bytes = unlimited
+
+copy-on-select = clipboard
+
+# Left option = alt for zsh word motions; right option keeps Canadian-layout accents.
+macos-option-as-alt = left
+
+shell-integration-features = ssh-env
+
+window-save-state = always
+
+mouse-hide-while-typing = true
+
+keybind = super+shift+r=prompt_tab_title
